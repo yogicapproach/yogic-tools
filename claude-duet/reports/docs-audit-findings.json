@@ -1,0 +1,51 @@
+{
+ "repo": "yogicapproach__yogic-tools",
+ "tracked_files": 13,
+ "opdocs": [
+  {
+   "file": "README.md",
+   "lines": 2,
+   "last_commit": "2026-09-12"
+  }
+ ],
+ "opdoc_count": 1,
+ "code_files": 7,
+ "env_in_code": 0,
+ "has_config": false,
+ "tests": 1,
+ "test_timing": false,
+ "last_commit": "2026-11-12",
+ "default_branch": "main",
+ "hardcoded_total": 0,
+ "findings": [
+  {
+   "kind": "missing-claude-md",
+   "severity": "low",
+   "file": "",
+   "line": 0,
+   "text": "No CLAUDE.md or AGENTS.md at the root",
+   "evidence": "agents working here get no repo rules",
+   "guess": false
+  },
+  {
+   "kind": "stub-readme",
+   "severity": "medium",
+   "file": "README.md",
+   "line": 1,
+   "text": "README is a stub (3 lines or fewer)",
+   "evidence": "# yogic-tools / Browser tools from Yogic Approach \u2014 SYP Companion extension: signed builds, one-click install, auto-update",
+   "guess": false
+  },
+  {
+   "kind": "tests-no-runtime",
+   "severity": "medium",
+   "file": "tests/test_check_version_drift.py",
+   "line": 0,
+   "text": "1 test files, no sign any of them report run time",
+   "evidence": "KA standard: every long-running test, harness or suite reports how long it took",
+   "guess": true
+  }
+ ],
+ "ignored_local_refs": 0,
+ "seconds": 0.0
+}
