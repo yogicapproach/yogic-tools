@@ -1,0 +1,14 @@
+path,class,confidence,reason,size,last_commit,commits,named_by
+.gitignore,final,high,"entry point, manifest or root config",32,2026-11-09,1,0
+README.md,final,high,"entry point, manifest or root config",123,2026-09-12,1,0
+index.html,final,high,"entry point, manifest or root config",1858,2026-09-12,1,1
+scripts/check_version_drift.py,supporting,medium,lives in a supporting folder,2550,2026-11-09,1,1
+syp/index.html,final,high,"entry point, manifest or root config",2151,2026-09-12,1,1
+syp/notes/pyv-pawanmuktasana-chakras-mantras-visualisation.html,supporting,medium,lives in a supporting folder,48905,2026-10-29,1,0
+syp/syp-companion/assets/icon-128.png,supporting,medium,lives in a supporting folder,602,2026-09-12,1,2
+syp/syp-companion/assets/promo-marquee-1400x560.png,supporting,medium,lives in a supporting folder,39564,2026-09-12,1,0
+syp/syp-companion/assets/promo-small-440x280.png,supporting,medium,lives in a supporting folder,10941,2026-09-12,1,0
+syp/syp-companion/assets/screenshot-1280x800.png,supporting,medium,lives in a supporting folder,102471,2026-09-12,1,0
+syp/syp-companion/index.html,final,high,"entry point, manifest or root config",4989,2026-10-09,4,1
+syp/syp-companion/privacy.html,final,medium,named by 1 other file(s),5271,2026-09-12,2,1
+tests/test_check_version_drift.py,supporting,medium,lives in a supporting folder,1465,2026-11-09,1,0
