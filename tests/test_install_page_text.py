@@ -34,6 +34,13 @@ class InstallPageText(unittest.TestCase):
         for disclosed in ("syp-search.pages.dev", "book list", "your own computer", "data URL"):
             self.assertIn(disclosed, lede)
 
+    def test_deep_links_are_not_said_to_open_the_printed_page(self):
+        """NAMED FAILURE: links carry the PDF page number; the page promised the printed one,
+        and a count of mapped books that the extension's own data does not support."""
+        html = PAGE.read_text(encoding="utf-8")
+        self.assertNotRegex(html, r"printed\s+page")
+        self.assertNotRegex(html, r"\d+\s+mapped\s+books")
+
 
 if __name__ == "__main__":
     unittest.main()
