@@ -20,7 +20,8 @@ browser tools. Every page here is **live and public**: change it through a branc
 1. **The privacy page and the store listings change together.** `syp/syp-companion/privacy.html`
    is the policy URL both store listings point to. If a new extension version stores or sends
    anything new, update it, and the date on it, in a PR that is merged *before* the store upload.
-   To find what a version stores, grep its source for `chrome.storage` and `fetch(`.
+   To find what a version stores, grep its source for `chrome.storage` and `fetch(`, and
+   for the wrappers around them: `storageSet(`, `relayFetchJson(` and `relayMessage(`.
 2. **Name no store version on the install page** (`syp/syp-companion/index.html`): it goes stale.
    The zip's version may stand there as "(version X)" and must be the latest release here;
    `python scripts/check_version_drift.py` fails when it is not. The stores can be ahead of the zip.

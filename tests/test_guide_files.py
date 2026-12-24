@@ -23,6 +23,12 @@ class GuideFiles(unittest.TestCase):
             for f in sorted((ROOT / folder).glob("*.py")):
                 self.assertIn(folder + "/", claude, f"{f.name} exists but CLAUDE.md is silent")
 
+    def test_storage_search_hint_covers_the_wrappers(self):
+        """NAMED FAILURE: searching only chrome.storage and fetch( misses the chapter and check writes."""
+        claude = (ROOT / "CLAUDE.md").read_text(encoding="utf-8")
+        for wrapper in ("storageSet(", "relayFetchJson(", "relayMessage("):
+            self.assertIn(wrapper, claude)
+
     def test_guides_do_not_name_an_unlisted_page(self):
         """NAMED FAILURE: both guide files pointed readers to a page that is unlisted on purpose."""
         self.assertTrue(unlisted(), "found no noindex page: is the search still right?")

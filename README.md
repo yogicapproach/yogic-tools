@@ -25,8 +25,8 @@ People normally install from the stores (Firefox Add-ons, Chrome Web Store; Edge
 Chrome listing). The browser updates a store install by itself. A zip from Releases is the
 manual alternative and does not update itself.
 
-The Firefox Add-ons and Chrome Web Store listings link to this site for their homepage, support
-(this repo's issues) and **privacy policy**.
+The Firefox Add-ons and Chrome Web Store listings link to this site for their **privacy policy**
+and to this repo's issues for support. The Firefox listing also has the install page as its homepage.
 
 ## Keeping it true
 
