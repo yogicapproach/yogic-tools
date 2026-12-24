@@ -1,3 +1,6 @@
 {"ts": "2026-12-24T05:02:38Z", "agent": "swarm 20261224T102529-yogic-tools", "issue": 9, "status": "claimed", "note": "repair PR 10 install page version lines"}
 {"ts": "2026-12-24T05:02:38Z", "agent": "swarm 20261224T102529-yogic-tools", "issue": 3, "status": "claimed", "note": "repair PR 7 README and Claude notes"}
 {"ts": "2026-12-24T05:04:21Z", "agent": "swarm 20261224T102529-yogic-tools", "issue": 11, "status": "claimed", "note": "new draft PR, privacy page for 0.9.3"}
+{"ts": "2026-12-24T05:17:58Z", "agent": "swarm 20261224T102529-yogic-tools", "issue": 9, "status": "done", "commit": "baf2d8afb20614ab04c24505f708759e0b11d36f", "branch": "wave28/yt-lede-version"}
+{"ts": "2026-12-24T05:17:58Z", "agent": "swarm 20261224T102529-yogic-tools", "issue": 3, "status": "done", "commit": "d77c489b8f31518db39a987d0ee3b6f57db44c7f", "branch": "wave27/yt-2"}
+{"ts": "2026-12-24T05:17:58Z", "agent": "swarm 20261224T102529-yogic-tools", "issue": 11, "status": "done", "commit": "21c33bfc1ee48fb6f06cba37bdebf4d4ddc7c1a5", "branch": "swarm/20261224-privacy-093"}
