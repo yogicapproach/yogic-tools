@@ -37,6 +37,14 @@ class PrivacyPage(unittest.TestCase):
         self.assertNotIn("nothing you read", flat)
         self.assertNotIn("this never leaves your device", flat)
 
+    def test_active_tab_is_not_said_to_add_the_bar(self):
+        """NAMED FAILURE: the bar comes from the content script, not from the activeTab permission."""
+        self.assertNotIn("to add the bar", section(self.html, "Permissions, and why"))
+
+    def test_local_check_is_kept_per_address(self):
+        """NAMED FAILURE: "the last check", while one result per address stays stored."""
+        self.assertIn("each address", self.stores)
+
 
 if __name__ == "__main__":
     unittest.main()

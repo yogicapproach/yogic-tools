@@ -55,11 +55,12 @@
         tweaks menu is shown.</li>
     <li><b>Chapter lists of books you opened.</b> When the chapters of a book come from the online
         index, the extension saves the chapter titles, their levels and page numbers, the book's
-        public id and the time, so that it need not download them again on every page turn. It
+        public id, the time, and the "Hosted search base" if you set one, so that it need not download them again on every page turn. It
         keeps up to 200 books and no book text. Anyone who can read this storage can see which of
         those books were opened.</li>
-    <li><b>The last check for a local server:</b> the address (normally
-        <code>localhost:8010</code>), whether it answered, and when.</li>
+    <li><b>The last check for a local server,</b> for each address used (normally only
+        <code>localhost:8010</code>, or a data URL you typed in): the address, whether it answered,
+        and when. An address stays in this list after you change the data URL.</li>
   </ul>
   <p>The extension does not send this storage to us and does not sync it. A search API key is sent
   only to the data URL you typed in. "Clear saved chapters" on the options page removes the chapter
@@ -104,7 +105,8 @@
   <h2>Permissions, and why</h2>
   <ul>
     <li><b>storage</b> — to keep what is listed above.</li>
-    <li><b>activeTab</b> — to add the bar to the page you are reading.</li>
+    <li><b>activeTab</b> — covers the tab you are in when you click the toolbar button; that click
+        shows or hides the bar.</li>
     <li><b>Access to satyamyogaprasad.net</b> — the site the bar works on.</li>
     <li><b>Access to <code>localhost:8010</code> and <code>127.0.0.1:8010</code></b> — to reach a
         companion server on your own computer.</li>
