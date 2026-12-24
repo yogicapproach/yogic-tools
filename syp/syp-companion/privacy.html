@@ -36,24 +36,36 @@
      <a href="./">SYP Companion</a> / Privacy</p>
 
   <h1>Privacy</h1>
-  <p class="date">SYP Companion · last updated 12 September 2026</p>
+  <p class="date">SYP Companion · last updated 24 December 2026 · describes version 0.9.3</p>
 
   <div class="box">
-    <p style="margin:0"><b>The extension collects nothing about you.</b> It has no analytics,
-    no telemetry, no accounts and no advertising. Nothing you read, search for or click is
-    recorded or sent to us — we have no server that could receive it.</p>
+    <p style="margin:0"><b>The extension does not track you.</b> It has no analytics, no
+    telemetry, no accounts and no advertising, and it does not send us your search words or your
+    clicks. To show a book's chapters and to search in it, it downloads that book's index from
+    our online index, and that request names the book. Everything it stores and every request it
+    can make is listed below.</p>
   </div>
 
   <h2>What it stores, and where</h2>
-  <p>Only your own settings, kept in your browser's local extension storage on your device:</p>
+  <p>All of this is kept in your browser's local extension storage, on your device:</p>
   <ul>
-    <li>Your reading tweaks (wide column, high contrast, larger line-height), per site.</li>
-    <li>Whether the bar is shown or hidden.</li>
-    <li>Anything you type into the options page — an optional data URL, and an optional
-        search API key.</li>
+    <li><b>Reading tweaks</b> (wide column, high contrast, larger line-height), per site.</li>
+    <li><b>What you save on the options page:</b> an optional data URL, an optional "Hosted search
+        base" address, an optional search API key, your default reading tweaks, and whether the
+        tweaks menu is shown.</li>
+    <li><b>Chapter lists of books you opened.</b> When the chapters of a book come from the online
+        index, the extension saves the chapter titles, their levels and page numbers, the book's
+        public id, the time, and the "Hosted search base" if you set one, so that it need not download them again on every page turn. It
+        keeps up to 200 books and no book text. Anyone who can read this storage can see which of
+        those books were opened.</li>
+    <li><b>The last check for a local server,</b> for each address used (normally only
+        <code>localhost:8010</code>, or a data URL you typed in): the address, whether it answered,
+        and when. An address stays in this list after you change the data URL.</li>
   </ul>
-  <p>This never leaves your device, is not synced to us, and is deleted when you remove the
-  extension.</p>
+  <p>The extension does not send this storage to us and does not sync it. A search API key is sent
+  only to the data URL you typed in. "Clear saved chapters" on the options page removes the chapter
+  lists; clearing your browser's cache or history does not. Removing the extension deletes
+  everything.</p>
 
   <h2>Every network request it can make</h2>
   <p>Stated in full, because "we don't collect data" should be checkable:</p>
@@ -64,31 +76,46 @@
         <b>This is not the book.</b> The index is a word list — which words appear on which
         page numbers — plus the chapter titles. It contains no sentences, no page text and no
         snippets, and it cannot be used to read the book. The extension downloads that
-        <i>one book's</i> index, named by the book's public id, and then matches your query
-        against it <b>on your device</b>. <b>Your search words are never sent anywhere.</b>
+        <i>one book's</i> index, named by the book's public id, when it needs the chapters of a
+        book you open or when you search in it. It then matches your query against the index
+        <b>on your device</b>. <b>Your search words are never sent to that site.</b>
         That is also why a hosted result shows only a page number and its chapter — there is
         no text on the server to quote from.</li>
-    <li><b>Your own computer, if you run the companion server.</b> If a local server is
-        reachable on <code>localhost:8010</code>, searches go to it. That is your machine
-        talking to itself; nothing leaves it.</li>
+    <li><b>The list of books, from the same site.</b> When you click into the title box to find
+        another book, the extension downloads the whole book list. What you type there is
+        matched on your device and is not sent.</li>
+    <li><b>Your own computer.</b> When you open a book, the extension checks whether a companion
+        server answers on <code>localhost:8010</code>, whether or not you run one. It
+        remembers the answer for up to ten minutes. For many books
+        it also asks that address for the book's chapter file. If a server answers, your searches
+        in a book go to it, with the book's id. That is your machine talking to itself; nothing
+        leaves it.</li>
     <li><b>A data URL you type in yourself.</b> The options page has a blank "data base URL"
-        field. If you fill it in with a remote address, the extension will send book ids and
-        search terms <i>to that address</i>, because you asked it to. Left blank — the default
-        — this never happens.</li>
+        field. If you fill it in with a remote address, that address takes the place of
+        <code>localhost:8010</code> above: the extension will send the check, book ids and
+        search terms <i>to that address</i>, with your search API key if you saved one, because
+        you asked it to. Left blank — the default — this never happens.</li>
+    <li><b>A "Hosted search base" you type in yourself.</b> This options field is for testing. If
+        you fill it in, book indexes and the book list are requested from that address instead of
+        <code>syp-search.pages.dev</code>.</li>
   </ul>
   <p>The extension loads no remote code and runs only on
   <code>satyamyogaprasad.net</code> and <code>localhost:8010</code>.</p>
 
   <h2>Permissions, and why</h2>
   <ul>
-    <li><b>storage</b> — to remember the settings above.</li>
-    <li><b>activeTab</b> — to add the bar to the page you are reading.</li>
+    <li><b>storage</b> — to keep what is listed above.</li>
+    <li><b>activeTab</b> — covers the tab you are in when you click the toolbar button; that click
+        shows or hides the bar.</li>
     <li><b>Access to satyamyogaprasad.net</b> — the site the bar works on.</li>
+    <li><b>Access to <code>localhost:8010</code> and <code>127.0.0.1:8010</code></b> — to reach a
+        companion server on your own computer.</li>
   </ul>
 
   <h2>Children, and sensitive data</h2>
-  <p>The extension asks for nothing, so it collects nothing from anyone of any age. It never
-  touches passwords, payment details, location, health information or your browsing history.
+  <p>The extension asks nobody, of any age, for personal details. It never touches passwords,
+  payment details, location or health information, and it does not read your browser's history;
+  the saved chapter lists above do show which books were opened.
   Its Firefox manifest declares <code>data_collection_permissions: none</code>, which Firefox
   shows you before you install.</p>
 
