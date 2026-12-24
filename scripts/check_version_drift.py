@@ -1,8 +1,9 @@
 """Fail when the SYP Companion install page shows a different version than the latest release.
 
-The install page (syp/syp-companion/index.html) hard-codes "(version X.Y.Z)" next to each store
-link. Releases on this repo are tagged syp-companion-vX.Y.Z. If the two differ, the page is stale
-(or the release is) and this exits non-zero.
+The install page (syp/syp-companion/index.html) hard-codes "(version X.Y.Z)" for the zip download
+only; the store links carry no number, because the stores can be ahead of the zip. Releases on this
+repo are tagged syp-companion-vX.Y.Z. If the two differ, the page is stale (or the release is) and
+this exits non-zero.
 
   python scripts/check_version_drift.py                  # asks `gh` for the latest release tag
   python scripts/check_version_drift.py --tag syp-companion-v0.11.0   # no network, for tests

@@ -45,27 +45,29 @@
     <img src="assets/icon-128.png" alt="">
     <div>
       <h1>SYP Companion</h1>
-      <div class="ver">version 0.8.3</div>
+      <div class="ver">for Chrome, Edge and Firefox</div>
     </div>
   </header>
 
   <p class="lede">A small pane above satyamyogaprasad.net pages: nested chapter navigation for
   923 mapped books, deep links that open a book at its printed page, and reading tweaks.
-  It stores your preferences on your own device. It sends nothing about you or what you read
-  to us: it only downloads the word-list search index for the book you are on from
-  syp-search.pages.dev (which reveals that book's public id), and talks to a data URL only if you
-  type one into the options page. <a href="privacy.html">Full list of requests</a>.</p>
+  It stores your preferences, and the chapter titles of books you open, on your own device. It
+  sends nothing about you or what you read to us, apart from this: it downloads the word-list
+  search index for the book you are on from syp-search.pages.dev (which reveals that book's
+  public id). It also gets the book list from there, looks for an optional companion server on
+  your own computer, and talks to a data URL only if you type one into the options page.
+  <a href="privacy.html">Full list of requests</a>.</p>
 
   <h2>Install</h2>
 
   <div class="row">
     <b>Firefox — desktop and Android</b>
-    <p>One build covers both. <a href="https://addons.mozilla.org/en-US/firefox/addon/syp-companion/">Install from Firefox Add-ons</a> (version 0.8.3).</p>
+    <p>One build covers both. <a href="https://addons.mozilla.org/en-US/firefox/addon/syp-companion/">Install from Firefox Add-ons</a>.</p>
   </div>
 
   <div class="row">
     <b>Chrome</b>
-    <p><a href="https://chromewebstore.google.com/detail/syp-companion/ocppcaghejeglmgkogklahalnejloaja">Install from the Chrome Web Store</a> (version 0.8.3).</p>
+    <p><a href="https://chromewebstore.google.com/detail/syp-companion/ocppcaghejeglmgkogklahalnejloaja">Install from the Chrome Web Store</a>.</p>
   </div>
 
   <div class="row">
@@ -77,7 +79,9 @@
 
   <h2>Install from a zip instead</h2>
   <p style="color:var(--muted);margin-top:0">Download the matching zip from
-     <a href="https://github.com/yogicapproach/yogic-tools/releases">Releases</a> and unzip it.</p>
+     <a href="https://github.com/yogicapproach/yogic-tools/releases">Releases</a> and unzip it.
+     The zip (version 0.8.3) is an older build than the one in the stores, and it does not
+     update itself. Use a store unless you need the zip.</p>
   <ol>
     <li><b>Chrome / Edge:</b> open <code>chrome://extensions</code> (or <code>edge://extensions</code>),
         turn on <b>Developer mode</b>, choose <b>Load unpacked</b>, and pick the unzipped
@@ -94,7 +98,7 @@
      install. To search inside a book it downloads that book's <b>search index</b> — a list of
      which words appear on which pages, plus chapter titles. <b>That is not the book</b>: no
      sentences, no page text. Your query is then matched <b>on your device</b>, so your search
-     words are never sent anywhere. <a href="privacy.html">Full privacy policy →</a></p>
+     words are never sent to that site. <a href="privacy.html">Full privacy policy →</a></p>
 
   <footer>
     <a href="https://github.com/yogicapproach/yogic-tools/issues">Report a problem or ask a question</a> ·
