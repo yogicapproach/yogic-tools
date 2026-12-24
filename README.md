@@ -11,8 +11,8 @@ Browser tools from [Yogic Approach](https://yogicapproach.com), published as a s
 | SYP tools group | `syp/index.html` | <http://yogicapproach.com/yogic-tools/syp/> |
 | SYP Companion install page | `syp/syp-companion/index.html` | <http://yogicapproach.com/yogic-tools/syp/syp-companion/> |
 | SYP Companion privacy policy | `syp/syp-companion/privacy.html` | <http://yogicapproach.com/yogic-tools/syp/syp-companion/privacy.html> |
-| Store listing images | `syp/syp-companion/assets/` | used by the store listings, not by a page |
-| Study notes (unlisted, `noindex`) | `syp/notes/` | not linked from anywhere on purpose |
+| Store listing images | `syp/syp-companion/assets/` | store listings; the icon is also used by the SYP pages |
+| Checks | `scripts/`, `tests/` | run `python -m unittest discover -s tests` |
 
 ## SYP Companion
 
@@ -30,8 +30,8 @@ The Firefox Add-ons and Chrome Web Store listings link to this site for their ho
 
 ## Keeping it true
 
-- The install page hard-codes the version it shows. After a new version reaches the stores,
-  update `syp/syp-companion/index.html` to match.
+- The install page should name no store version, because it goes stale. The zip's version may stand
+  there and must match the latest release: `python scripts/check_version_drift.py` checks it.
 - The privacy page describes what the extension stores. A new version that stores or sends
   anything new needs `privacy.html` updated **before** it goes to the stores, and the
   "last updated" date moved.
